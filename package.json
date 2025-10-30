@@ -1,0 +1,14 @@
+{
+  "name": "qa-dojo-practice",
+  "version": "1.0.1",
+  "description": "Learning project for automation with JS/TS",
+  "main": "index.js",
+  "scripts": {},
+  "author": "Anna Dvyhun",
+  "license": "ISC",
+  "keywords": [],
+  "devDependencies": {
+    "@playwright/test": "^1.55.1",
+    "@types/node": "^24.6.2"
+  }
+}
